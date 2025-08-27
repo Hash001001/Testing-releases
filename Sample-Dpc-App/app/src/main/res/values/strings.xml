@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SampleDpcApp</string>
+    <string name="wrong_password">Wrong password</string>
+    <string name="dialog_enter_password_login">Login</string>
+    <string name="dialog_enter_password_cancel">Cancel</string>
+    <string name="enter_admin_password">Enter administrator password</string>
+    <string name="white_app_name">Sample DPC</string>
+    <string name="select_system_launcher">Select %s as a default launcher and check \'Always\':</string>
+
+</resources>
